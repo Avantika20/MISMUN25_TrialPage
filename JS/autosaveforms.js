@@ -45,7 +45,7 @@ setInterval(() => {
 }, 1000);
 
 
-// AttemptLoad()
+AttemptLoad()
 // window.location.replace("/registrationsclosed.html")
 
 let Desc = document.querySelector(".descpog")
@@ -63,28 +63,3 @@ if (Desc) {
 }
 
 // NOTE : Changing the order of fields will cause the data to save in that order. It is not recommended to change the order once form has been released.
-
-var countDownDate = new Date("2025-8-27 23:59:59").getTime();
-        
-        // Update the count down every 1 second
-var x = setInterval(function() {
-
-    // Get today's date and time
-    var now = new Date().getTime();
-
-    // Find the distance between now and the count down date
-    var distance = countDownDate - now;
-
-    // Time calculations for days, hours, minutes and seconds
-    var days = Math.floor(distance / (1000 * 60 * 60 * 24));
-    var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-    var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-    var seconds = Math.floor((distance % (1000 * 60)) / 1000);
-
-    // Display the result in the element with id="demo"
-
-    // If the count down is finished, write some text
-    if (distance < 0) {
-    clearInterval(x);
-    }
-}, 1000);
